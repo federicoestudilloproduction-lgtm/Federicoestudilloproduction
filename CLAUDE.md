@@ -4,17 +4,37 @@ Guidance for Claude Code when working in this repository.
 
 ## Project
 
-A website. The repository is new and holds only a README so far.
+- `flexxo/`: Flexxo Casino, a play-money casino site with seven original
+  games, a wallet, rewards, a Club and provably fair results. See
+  `flexxo/README.md`. It shares its logo and green with the separate Flexxo
+  sports and trading site, which lives in another project.
 
 ## Stack
 
-Not chosen yet. When a framework, build tool or hosting provider is picked,
-record it here.
+- Plain HTML, CSS and JavaScript modules. No framework, no build step, no
+  dependencies.
+- Hash routing (`#lobby`, `#surge`, ...), state in localStorage.
+- Font: Archivo, self-hosted in `flexxo/assets/fonts/`.
+- Preview: a private Claude artifact. Do not deploy it to Netlify or any
+  other host unless the user asks.
 
 ## Commands
 
-None yet. Add the install, dev server, build and test commands here once they
-exist.
+- Run locally: `cd flexxo && python3 -m http.server 8765`, then open
+  http://localhost:8765 (it must be http or https, not a file:// page).
+- Regenerate Cascade's payout tables: `node flexxo/tools/cascade-tables.js`.
+- No tests or linter yet.
+
+## Design rules for flexxo
+
+- No colour-wash or rainbow gradients, no glass blur, no pills around static
+  text. Depth comes from lit top edges and soft shadows.
+- Interface motion: 100/150/200/300ms, ease-out in, ease-in out, transform
+  and opacity only, no bounce. Game animations are content and may run
+  longer. Every animation respects reduced motion and the Animations
+  preference.
+- It must not look like the trading site: no price tickers, sparklines or
+  line charts.
 
 ## Working across machines
 

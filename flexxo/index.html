@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flexxo Casino</title>
+<meta name="claude:search" content="Flexxo Casino is a play-money online casino with seven original games: Surge, Pivot, Strike, Vault, Cascade, Twenty-One and Orbit. Players make a local account, deposit and withdraw demo funds in dollars or crypto, follow live crypto prices, claim rewards and check every result with provably fair seeds. Dark, flat interface with green accents, in the style of a crypto casino lobby.">
+<meta name="description" content="Play-money casino originals with provably fair results, a multi-currency wallet and live crypto prices.">
+<meta name="theme-color" content="#090909">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+<script>
+  // Applied before first paint, so a visitor who turned animation off never sees it.
+  (function () {
+    var d = document.documentElement, v = null;
+    try { v = JSON.parse(localStorage.getItem("flexxo-casino-v1") || "{}").prefs; } catch (e) {}
+    var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    d.dataset.motion = v && v.motion === false ? "off" : reduce ? "off" : "on";
+  })();
+</script>
+</head>
+<body>
+<div class="backdrop" id="backdrop" aria-hidden="true"></div>
+<a class="skip" href="#view">Skip to content</a>
+
+<header class="top">
+  <div class="top-in">
+    <a class="wordmark" href="#lobby" aria-label="Flexxo Casino, games">
+      <svg class="mark" viewBox="0 0 87.5 92" aria-hidden="true"><path fill="#fff" d="M19.6 0h25l-19.56 92h-25z"/><path fill="var(--go)" d="M50 0h37.5l-5.32 25h-37.5zM42.56 35h27l-4.46 21h-27z"/></svg>
+      <span>Fle<i>xx</i>o</span>
+      <small>Casino</small>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#lobby" data-nav="lobby">Games</a>
+      <a href="#rewards" data-nav="rewards">Rewards</a>
+      <a href="#club" data-nav="club">Club</a>
+      <a href="#fairness" data-nav="fairness">Fairness</a>
+    </nav>
+    <div class="top-right" id="topRight"></div>
+  </div>
+</header>
+
+<main id="view" tabindex="-1"></main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <a class="wordmark" href="#lobby" aria-label="Flexxo Casino, games">
+        <svg class="mark" viewBox="0 0 87.5 92" aria-hidden="true"><path fill="#fff" d="M19.6 0h25l-19.56 92h-25z"/><path fill="var(--go)" d="M50 0h37.5l-5.32 25h-37.5zM42.56 35h27l-4.46 21h-27z"/></svg>
+        <span>Fle<i>xx</i>o</span>
+      </a>
+      <p>Flexxo Casino runs on play money. Nothing you deposit, win or withdraw here is real money.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="#lobby">Games</a>
+      <a href="#rewards">Rewards</a>
+      <a href="#club">Club</a>
+      <a href="#fairness">Fairness</a>
+      <a href="#wallet">Wallet</a>
+      <a href="#safer-play">Safer play</a>
+      <a href="#preferences">Preferences</a>
+    </nav>
+    <p class="foot-help"><b>21+</b> Gambling should stay fun. If it isn't, take a break and talk to someone: call or text 1-800-GAMBLER, free and open around the clock.</p>
+  </div>
+</footer>
+
+<nav class="botnav" aria-label="Quick">
+  <a href="#lobby" data-nav="lobby"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Games</a>
+  <button type="button" data-action="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Search</button>
+  <a href="#wallet" data-nav="wallet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg>Wallet</a>
+  <a href="#rewards" data-nav="rewards"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg>Rewards</a>
+  <a href="#profile" data-nav="profile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Profile</a>
+</nav>
+
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+<dialog class="modal" id="modal" aria-labelledby="modalTitle"></dialog>
+
+<noscript><p class="noscript">Flexxo Casino needs JavaScript to run.</p></noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
