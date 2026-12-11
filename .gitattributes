@@ -1,0 +1,2 @@
+# Keep shell scripts in Unix line endings so hooks also run on Windows.
+*.sh text eol=lf
